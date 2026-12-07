@@ -16,6 +16,10 @@ public class PlayerHealth : MonoBehaviour
     
     [Tooltip("Put your health bar pictures here. Element 0 MUST be the empty/dead bar, and the last Element MUST be the full bar.")]
     public Sprite[] healthStateSprites;
+    
+    //Audio Playing for when the player takes damage
+    [SerializeField] private AudioClip ratHurtAudioClip;
+    private AudioSource audioSource;
 
     void Start()
     {
