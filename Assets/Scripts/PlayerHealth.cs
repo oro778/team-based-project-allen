@@ -31,6 +31,10 @@ public class PlayerHealth : MonoBehaviour
     {
         // Subtract the damage from our current health pool
         currentHealth -= damageAmount;
+        
+        //play the audio clip
+        audioSource.clip = ratHurtAudioClip;
+        audioSource.Play();
 
         // Failsafe: Don't let health drop below exactly 0 (no negative numbers)
         if (currentHealth < 0)
